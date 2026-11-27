@@ -767,14 +767,14 @@ extern "C" void app_main(void)
     afe_config->vad_init = false;
     afe_config->agc_init = false;
 
+// Prefer external PSRAM for large speech-processing allocations.
+afe_config->memory_alloc_mode = AFE_MEMORY_ALLOC_MORE_PSRAM;
+
     // ------------------------------------------------------------
     // STEP 6: Create AFE instance.
     // ------------------------------------------------------------
 
     afe_handle =
-
-// Prefer external PSRAM for large speech-processing allocations.
-afe_config->memory_alloc_mode = AFE_MEMORY_ALLOC_MORE_PSRAM;
 
         esp_afe_handle_from_config(afe_config);
 
