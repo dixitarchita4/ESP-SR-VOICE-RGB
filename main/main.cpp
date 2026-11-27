@@ -772,6 +772,10 @@ extern "C" void app_main(void)
     // ------------------------------------------------------------
 
     afe_handle =
+
+// Prefer external PSRAM for large speech-processing allocations.
+afe_config->memory_alloc_mode = AFE_MEMORY_ALLOC_MORE_PSRAM;
+
         esp_afe_handle_from_config(afe_config);
 
     if (!afe_handle)
