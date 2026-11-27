@@ -4,7 +4,7 @@
  * ONETRONIX ESP-SR VOICE RGB
  * ================================================================
  *
- * Controller : ESP32-S3 N16R8
+ * Controller : ESP32-S3 
  * Framework  : ESP-IDF 6.1
  * Language   : C++
  *
